@@ -1,0 +1,10 @@
+build/*.exe
+build/*.dll
+build/*.o
+build/*.obj
+models/
+data/raw/
+data/corpus/
+.venv/
+__pycache__/
+*.pyc

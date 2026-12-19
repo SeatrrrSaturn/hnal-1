@@ -1,0 +1,6 @@
+# zhiyu crawl 种子列表，一行一个，只抓正文页
+https://www.people.com.cn/
+https://www.163.com/
+https://www.thepaper.cn/
+https://news.cctv.com/
+https://www.gcores.com/
